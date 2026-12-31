@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Tim's blog</title><link>https://t-mmlr.github.io/</link><description>Recent content on Tim's blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 30 Dec 2026 17:15:05 +0100</lastBuildDate><atom:link href="https://t-mmlr.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>About</title><link>https://t-mmlr.github.io/about/</link><pubDate>Wed, 30 Dec 2026 17:15:05 +0100</pubDate><guid>https://t-mmlr.github.io/about/</guid><description>&lt;p&gt;Welcome to my personal blog.&lt;/p&gt;
-&lt;p&gt;I&amp;rsquo;m Tim, a french graphics programmer.&lt;/p&gt;
-&lt;p&gt;Contact links :&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m Tim, a french graphics programmer. I specialize in :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Optimization (GPU, memory)&lt;/li&gt;
+&lt;li&gt;Low level graphics APIs (D3D12, Vulkan, Metal4)&lt;/li&gt;
+&lt;li&gt;Consoles, PC, Mac and handheld devices development&lt;/li&gt;
+&lt;li&gt;Modern C++&lt;/li&gt;
+&lt;li&gt;Memory management and multithreading problems&lt;/li&gt;
+&lt;li&gt;Unreal Engine 5&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Contact links :
 &lt;div class="social-icons" &gt;
 &lt;a href="https://www.linkedin.com/in/Tim-Godreuil" target="_blank" rel="noopener noreferrer me"
 title="Linkedin"&gt;
@@ -11,4 +19,5 @@ stroke-linecap="round" stroke-linejoin="round"&gt;
 &lt;circle cx="4" cy="4" r="2"&gt;&lt;/circle&gt;
 &lt;/svg&gt;
 &lt;/a&gt;
-&lt;/div&gt;</description></item></channel></rss>
+&lt;/div&gt;
+&lt;/p&gt;</description></item></channel></rss>
